@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Inventory & Billing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth-container">
+        <h1>Inventory Pro</h1>
+        <button id="login-btn">Login with Google</button>
+    </div>
+
+    <main id="app-container" class="hidden">
+        <header>
+            <h2>Dashboard</h2>
+            <button id="logout-btn">Logout</button>
+        </header>
+
+        <section id="inventory-section">
+            <h3>Add New Product</h3>
+            <form id="product-form">
+                <input type="text" id="p-name" placeholder="Product Name" required>
+                <input type="number" id="p-price" placeholder="Price" required>
+                <input type="number" id="p-stock" placeholder="Initial Stock" required>
+                <button type="submit">Add Product</button>
+            </form>
+
+            <h3>Current Inventory</h3>
+            <table id="inventory-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                    </tr>
+                </thead>
+                <tbody id="inventory-body"></tbody>
+            </table>
+        </section>
+
+        <section id="billing-section">
+            <h3>Billing</h3>
+            <div class="billing-controls">
+                <select id="item-select"></select>
+                <button id="add-to-bill">Add to Bill</button>
+            </div>
+            <ul id="bill-list"></ul>
+            <h4>Total: $<span id="total-amount">0</span></h4>
+            <button id="checkout-btn">Complete Checkout</button>
+        </section>
+
+        <section id="history-section">
+            <h3>Past Bills</h3>
+            <ul id="past-bills-list"></ul>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

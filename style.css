@@ -1,0 +1,27 @@
+body { font-family: 'Segoe UI', sans-serif; background: #f4f7f6; margin: 0; padding: 20px; }
+.hidden { display: none !important; }
+
+#auth-container { text-align: center; margin-top: 100px; }
+#app-container { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 1000px; margin: auto; }
+
+header { grid-column: 1 / span 2; display: flex; justify-content: space-between; align-items: center; background: #333; color: white; padding: 10px 20px; border-radius: 8px; }
+
+section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+
+/* Make the history section span both columns at the bottom */
+#history-section { grid-column: 1 / span 2; }
+
+input, select, button { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px; }
+
+button { background: #28a745; color: white; border: none; cursor: pointer; transition: 0.3s; font-weight: bold; }
+button:hover { background: #218838; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border-bottom: 1px solid #eee; padding: 10px; text-align: left; }
+.low-stock { color: red; font-weight: bold; }
+
+/* Styles for the past bills list */
+#past-bills-list { list-style-type: none; padding: 0; }
+#past-bills-list li { display: flex; justify-content: space-between; align-items: center; background: #f9f9f9; padding: 10px; margin-bottom: 10px; border-radius: 5px; border: 1px solid #ddd;}
+.download-btn { width: auto; background: #007bff; margin: 0; padding: 5px 15px; font-size: 14px;}
+.download-btn:hover { background: #0056b3; }
